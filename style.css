@@ -1,0 +1,157 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+}
+
+body {
+    line-height: 1.6;
+    background-color: #90d2d2;
+    background-image: url('ph1.jpg');
+    background-size: cover;
+    background-position: center;
+    background-repeat: no-repeat;
+    background-attachment: fixed;
+    font-family: 'Roboto', sans-serif;
+    display: flex;
+    flex-direction: column;
+
+    min-height: 100vh;
+    min-width: 320px;
+    margin: 0;
+    padding: 20px;
+    box-sizing: border-box;
+}
+
+.container {
+    max-width: 1000px;
+    margin: 0 auto;
+    padding: 0 20px;
+}
+
+header {
+    background: #2d5a27;
+    color: white;
+    padding: 15px 0;
+}
+
+header .container {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+header h1 {
+    font-size: 24px;
+}
+
+nav a {
+    color: white;
+    text-decoration: none;
+    margin-left: 20px;
+}
+
+nav a:hover {
+    text-decoration: underline;
+}
+
+.hero {
+    background: #4a7c44;
+    color: white;
+    text-align: center;
+    padding: 80px 20px;
+}
+
+.hero h2 {
+    font-size: 32px;
+    margin-bottom: 10px;
+}
+
+section {
+    padding: 40px 0;
+}
+
+.about {
+    background: #f4f4f4;
+    text-align: center;
+}
+
+.about h3,
+.services h3 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #2d5a27;
+}
+
+.services {
+    background: #fff;
+}
+
+.service-cards {
+    display: flex;
+    gap: 20px;
+    flex-wrap: wrap;
+}
+
+.card {
+    flex: 1;
+    min-width: 250px;
+    background: #f9f9f9;
+    padding: 20px;
+    border: 1px solid #ddd;
+    border-radius: 5px;
+}
+
+.card h4 {
+    color: #2d5a27;
+    margin-bottom: 10px;
+}
+
+.gallery {
+    background: #f4f4f4;
+    text-align: center;
+}
+
+.gallery h3 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #2d5a27;
+}
+
+.gallery-grid {
+    display: flex;
+    gap: 15px;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.gallery-grid img {
+    width: 220px;
+    height: 150px;
+    object-fit: cover;
+    border: 3px solid #2d5a27;
+    border-radius: 5px;
+}
+
+.contact {
+    background: #fff;
+    text-align: center;
+}
+
+.contact h3 {
+    font-size: 26px;
+    margin-bottom: 20px;
+    color: #2d5a27;
+}
+
+.contact p {
+    margin: 10px 0;
+    font-size: 18px;
+}
+
+footer {
+    background: #2d5a27;
+    color: white;
+    text-align: center;
+    padding: 20px 0;
+}
